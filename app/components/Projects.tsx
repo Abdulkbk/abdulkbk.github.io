@@ -1,44 +1,35 @@
 const projects = [
   {
     id: 1,
-    title: "Distributed Task Queue",
+    title: "Aurora",
     description:
-      "A high-performance distributed task queue built with Go, featuring automatic retries, dead letter queues, and real-time monitoring dashboard.",
-    tags: ["Go", "Redis", "Docker", "gRPC"],
-    github: "#",
+      "A CLI tool for building custom Docker images from GitHub PRs and forks for Lightning Polar. Makes it easy for code reviewers to test proposed changes without manually cloning repos or dealing with complex build setups.",
+    tags: ["Go", "Docker"],
+    github: "https://github.com/Abdulkbk/aurora",
     live: "#",
     status: "active",
   },
   {
     id: 2,
-    title: "Lightning Network Tools",
+    title: "Lightning Polar",
     description:
-      "Open source contribution to Lightning Network development tools. Implemented new features for node management and payment routing.",
-    tags: ["TypeScript", "Bitcoin", "LND", "Node.js"],
-    github: "#",
+      "A tool that helps Lightning Network developers quickly spin up local networks for testing. I contribute to the project and serve as a maintainer.",
+    tags: ["TypeScript", "Electron", "Docker"],
+    github: "https://github.com/jamaljsr/polar",
     live: null,
     status: "maintained",
   },
   {
     id: 3,
-    title: "Real-time Collaboration Platform",
+    title: "Lightning Network Daemon",
     description:
-      "A Notion-like document editor with real-time collaboration using CRDTs for conflict resolution and WebSocket for live updates.",
-    tags: ["React", "TypeScript", "PostgreSQL", "WebSocket"],
-    github: "#",
+      "A complete Lightning Network node implementation with pluggable chain backends including btcd, bitcoind, and neutrino. I contribute to the project through PRs and code reviews.",
+    tags: ["Go", "Docker", "PostgreSQL", "Cryptography"],
+    github: "https://github.com/lightningnetwork/lnd",
     live: "#",
     status: "active",
   },
-  {
-    id: 4,
-    title: "CLI Package Manager",
-    description:
-      "A fast, minimal package manager for custom development tools. Features parallel downloads and efficient dependency resolution.",
-    tags: ["Rust", "CLI", "Tokio"],
-    github: "#",
-    live: null,
-    status: "beta",
-  },
+
 ];
 
 const statusColors: Record<string, string> = {
@@ -78,9 +69,8 @@ export default function Projects() {
                   </span>
                   <span className="text-[#00d4ff] text-sm">◆</span>
                   <span
-                    className={`text-xs px-2 py-0.5 border ${
-                      statusColors[project.status]
-                    }`}
+                    className={`text-xs px-2 py-0.5 border ${statusColors[project.status]
+                      }`}
                   >
                     {project.status}
                   </span>

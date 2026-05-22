@@ -18,28 +18,19 @@ export default function About() {
           <div className="space-y-6">
             <div className="cyber-card">
               <p className="text-[#8a8a8a] leading-relaxed">
-                <span className="text-[#00ff9f]">&gt;</span> Hello! I&apos;m
-                Abdulbasit, a software engineer who thrives at the intersection
-                of elegant code and complex systems. My journey into programming
-                began with curiosity about how things work under the hood.
-              </p>
-            </div>
-
-            <div className="cyber-card">
-              <p className="text-[#8a8a8a] leading-relaxed">
-                <span className="text-[#00ff9f]">&gt;</span> Today, I focus on
-                building robust web applications and contributing to open source
-                projects. I believe in writing code that&apos;s not just
-                functional, but maintainable and scalable.
+                <span className="text-[#00ff9f]">&gt;</span> I&apos;m
+                Abdullahi — I got hooked on programming the moment I
+                understood how a hash function works. Now I build software
+                across the stack, but what really drives me is cryptography,
+                consensus protocols, and making machines reason.
               </p>
             </div>
 
             <div className="cyber-card">
               <p className="text-[#8a8a8a] leading-relaxed">
                 <span className="text-[#00ff9f]">&gt;</span> When I&apos;m not
-                coding, you&apos;ll find me exploring new technologies, reading
-                technical documentation, or diving deep into distributed systems
-                architecture.
+                coding, you&apos;ll find me reading books, gymming, or sleeping
+                lol.
               </p>
             </div>
           </div>
@@ -56,23 +47,19 @@ export default function About() {
             <div className="space-y-4 font-mono text-sm">
               <div className="flex justify-between border-b border-[#2a2a2a] pb-3">
                 <span className="text-[#555555]">location:</span>
-                <span className="text-[#e0e0e0]">Nigeria</span>
+                <span className="text-[#e0e0e0]">Global</span>
               </div>
               <div className="flex justify-between border-b border-[#2a2a2a] pb-3">
                 <span className="text-[#555555]">focus:</span>
-                <span className="text-[#00d4ff]">Full Stack Development</span>
+                <span className="text-[#00d4ff]">Software Engineer</span>
               </div>
               <div className="flex justify-between border-b border-[#2a2a2a] pb-3">
-                <span className="text-[#555555]">interests:</span>
-                <span className="text-[#ff0090]">Distributed Systems</span>
+                <span className="text-[#555555]">domains:</span>
+                <span className="text-[#ff0090]">Cryptography, Distributed Systems, and AI</span>
               </div>
               <div className="flex justify-between border-b border-[#2a2a2a] pb-3">
-                <span className="text-[#555555]">status:</span>
-                <span className="text-[#00ff9f]">Open to opportunities</span>
-              </div>
-              <div className="flex justify-between">
-                <span className="text-[#555555]">coffee_level:</span>
-                <span className="text-[#ffb800]">████████░░ 80%</span>
+                <span className="text-[#555555]">open to work:</span>
+                <span className="text-[#00ff9f]">Yes, if it interesting</span>
               </div>
             </div>
 

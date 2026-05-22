@@ -7,25 +7,25 @@ const skillCategories = [
     id: "languages",
     name: "Languages",
     icon: "</>",
-    skills: ["TypeScript", "JavaScript", "Python", "Go", "Rust"],
+    skills: ["Go", "Python", "Rust", "JavaScript"],
   },
   {
     id: "frontend",
     name: "Frontend",
     icon: "[ ]",
-    skills: ["React", "Next.js", "TailwindCSS", "Vue.js", "HTML/CSS"],
+    skills: ["React", "Next.js", "TailwindCSS"],
   },
   {
     id: "backend",
     name: "Backend",
     icon: "{ }",
-    skills: ["Node.js", "Express", "PostgreSQL", "MongoDB", "GraphQL"],
+    skills: ["Go", "FastAPI", "Node.js"],
   },
   {
     id: "tools",
     name: "Tools & DevOps",
     icon: "$ _",
-    skills: ["Git", "Docker", "Linux", "AWS", "CI/CD"],
+    skills: ["Git", "Docker", "Linux", "GCP", "CI/CD"],
   },
 ];
 
@@ -62,11 +62,10 @@ export default function Skills() {
                   <button
                     key={category.id}
                     onClick={() => setActiveCategory(category.id)}
-                    className={`w-full text-left px-4 py-3 font-mono text-sm transition-all duration-300 border ${
-                      activeCategory === category.id
-                        ? "bg-[#1a1a1a] border-[#00d4ff] text-[#00d4ff]"
-                        : "bg-transparent border-[#2a2a2a] text-[#8a8a8a] hover:border-[#555555] hover:text-[#e0e0e0]"
-                    }`}
+                    className={`w-full text-left px-4 py-3 font-mono text-sm transition-all duration-300 border ${activeCategory === category.id
+                      ? "bg-[#1a1a1a] border-[#00d4ff] text-[#00d4ff]"
+                      : "bg-transparent border-[#2a2a2a] text-[#8a8a8a] hover:border-[#555555] hover:text-[#e0e0e0]"
+                      }`}
                   >
                     <span className="text-[#00ff9f] mr-2">{category.icon}</span>
                     {category.name}

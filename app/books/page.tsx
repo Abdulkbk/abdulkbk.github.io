@@ -120,7 +120,7 @@ const books: Book[] = [
     id: 13,
     title: "The New Silk Roads",
     author: "Peter Frankopan",
-    status: "reading",
+    status: "queued",
     tags: ["History", "Geopolitics"],
     note: "Reorients our view of the world, placing Central Asia back at the center of global power.",
   },
@@ -205,9 +205,7 @@ export default function BooksPage() {
           )}
 
           {/* Queued */}
-          {queued.length > 0 && (
-            <BookSection title="up_next" books={queued} />
-          )}
+          {queued.length > 0 && <BookSection title="up_next" books={queued} />}
 
           {/* Completed */}
           {completed.length > 0 && (
@@ -220,8 +218,8 @@ export default function BooksPage() {
       <footer className="bg-[#0d0d0d] border-t border-[#2a2a2a] py-8">
         <div className="container text-center">
           <p className="text-[#555555] text-xs font-mono">
-            <span className="text-[#00ff9f]">$</span> echo &quot;end of
-            reading list&quot;
+            <span className="text-[#00ff9f]">$</span> echo &quot;end of reading
+            list&quot;
             <span className="animate-pulse ml-1 text-[#00d4ff]">_</span>
           </p>
         </div>

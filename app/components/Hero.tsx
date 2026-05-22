@@ -4,10 +4,14 @@ import { useEffect, useState } from "react";
 
 const roles = [
   "Software Engineer",
-  "Full Stack Developer",
+  "Full Stack Engineer",
   "Open Source Contributor",
-  "Tech Enthusiast",
 ];
+
+const data = {
+  name: "Abdullahi Yunus",
+  description: "Software engineer exploring the intersections of cryptography, distributed systems, and AI. I craft resilient systems, break down complex problems, and obsess over the elegant math that keeps the internet secure.",
+}
 
 export default function Hero() {
   const [currentRole, setCurrentRole] = useState(0);
@@ -70,7 +74,7 @@ export default function Hero() {
 
             {/* Name */}
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-4 text-[#e0e0e0]">
-              Abdulbasit Khalid
+              {data.name}
             </h1>
 
             {/* Dynamic role */}
@@ -82,9 +86,7 @@ export default function Hero() {
 
             {/* Description */}
             <p className="text-[#8a8a8a] text-sm md:text-base leading-relaxed mb-8 max-w-xl">
-              I build things for the web and explore the depths of distributed
-              systems. Passionate about clean code, open source, and pushing the
-              boundaries of what&apos;s possible with technology.
+              {data.description}
             </p>
 
             {/* CTA buttons */}

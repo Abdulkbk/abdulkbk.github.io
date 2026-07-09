@@ -6,8 +6,8 @@ const projects = [
       "A CLI tool for building custom Docker images from GitHub PRs and forks for Lightning Polar. Makes it easy for code reviewers to test proposed changes without manually cloning repos or dealing with complex build setups.",
     tags: ["Go", "Docker"],
     github: "https://github.com/Abdulkbk/aurora",
-    live: "#",
-    status: "active",
+    live: null,
+    status: "owner",
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ const projects = [
     tags: ["TypeScript", "Electron", "Docker"],
     github: "https://github.com/jamaljsr/polar",
     live: null,
-    status: "maintained",
+    status: "maintainer",
   },
   {
     id: 3,
@@ -26,17 +26,25 @@ const projects = [
       "A complete Lightning Network node implementation with pluggable chain backends including btcd, bitcoind, and neutrino. I contribute to the project through PRs and code reviews.",
     tags: ["Go", "Docker", "PostgreSQL", "Cryptography"],
     github: "https://github.com/lightningnetwork/lnd",
-    live: "#",
-    status: "active",
+    live: null,
+    status: "contributor",
   },
-
+  {
+    id: 4,
+    title: "btcwallet",
+    description:
+      "A Go-based daemon implementation of a Bitcoin wallet, part of the btcsuite ecosystem. I contribute to the project through code reviews and optimizing database operations and the address store.",
+    tags: ["Go", "Bitcoin", "Database", "Cryptography"],
+    github: "https://github.com/btcsuite/btcwallet",
+    live: null,
+    status: "contributor",
+  },
 ];
 
 const statusColors: Record<string, string> = {
-  active: "text-[#00ff9f] border-[#00ff9f]",
-  maintained: "text-[#00d4ff] border-[#00d4ff]",
-  beta: "text-[#ffb800] border-[#ffb800]",
-  archived: "text-[#555555] border-[#555555]",
+  owner: "text-[#00ff9f] border-[#00ff9f]",
+  maintainer: "text-[#00d4ff] border-[#00d4ff]",
+  contributor: "text-[#ffb800] border-[#ffb800]",
 };
 
 export default function Projects() {
@@ -69,8 +77,9 @@ export default function Projects() {
                   </span>
                   <span className="text-[#00d4ff] text-sm">◆</span>
                   <span
-                    className={`text-xs px-2 py-0.5 border ${statusColors[project.status]
-                      }`}
+                    className={`text-xs px-2 py-0.5 border ${
+                      statusColors[project.status]
+                    }`}
                   >
                     {project.status}
                   </span>

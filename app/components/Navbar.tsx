@@ -40,8 +40,10 @@ export default function Navbar() {
     });
 
     navLinks.forEach((link) => {
-      const element = document.querySelector(link.href);
-      if (element) observer.observe(element);
+      if (link.href.startsWith("#")) {
+        const element = document.querySelector(link.href);
+        if (element) observer.observe(element);
+      }
     });
 
     return () => observer.disconnect();
@@ -81,7 +83,7 @@ export default function Navbar() {
                 <span className="text-[#00ff9f] mr-1">$</span>
                 {link.name}
                 {activeSection === link.name.toLowerCase() && (
-                  <span className="absolute -bottom-1 left-0 w-full h-px bg-gradient-to-r from-[#00d4ff] to-[#ff0090]" />
+                  <span className="absolute -bottom-1 left-0 w-full h-px bg-linear-to-r from-[#00d4ff] to-[#ff0090]" />
                 )}
               </a>
             </li>

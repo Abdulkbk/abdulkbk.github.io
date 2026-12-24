@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 const roles = [
   "Software Engineer",
-  "Full Stack Engineer",
+  "Security Researcher",
   "Open Source Contributor",
 ];
 

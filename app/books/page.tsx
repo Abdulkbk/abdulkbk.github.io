@@ -132,6 +132,34 @@ const books: Book[] = [
     tags: ["Systems", "Data"],
     note: "A comprehensive guide to the design of distributed data-intensive applications.",
   },
+  {
+    id: 15,
+    title: "The Simple Path to Wealth",
+    author: "JL Collins",
+    status: "completed",
+    tags: ["Finance", "Investing"],
+  },
+  {
+    id: 16,
+    title: "The Mountain Is You",
+    author: "Brianna Wiest",
+    status: "reading",
+    tags: ["Personal Growth"],
+  },
+  {
+    id: 17,
+    title: "The Dawn of Everything",
+    author: "David Graeber and David Wengrow",
+    status: "reading",
+    tags: ["History", "Anthropology"],
+  },
+  {
+    id: 18,
+    title: "Range",
+    author: "David Epstein",
+    status: "queued",
+    tags: ["Learning", "Career"],
+  },
 ];
 
 export default function BooksPage() {

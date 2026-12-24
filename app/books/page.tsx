@@ -120,7 +120,7 @@ const books: Book[] = [
     id: 13,
     title: "The New Silk Roads",
     author: "Peter Frankopan",
-    status: "queued",
+    status: "completed",
     tags: ["History", "Geopolitics"],
     note: "Reorients our view of the world, placing Central Asia back at the center of global power.",
   },

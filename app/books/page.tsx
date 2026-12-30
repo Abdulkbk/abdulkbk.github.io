@@ -138,6 +138,7 @@ const books: Book[] = [
     author: "JL Collins",
     status: "completed",
     tags: ["Finance", "Investing"],
+    note: "A guide to building financial independence by saving consistently, avoiding debt, and investing in low-cost index funds.",
   },
   {
     id: 16,
@@ -145,6 +146,7 @@ const books: Book[] = [
     author: "Brianna Wiest",
     status: "reading",
     tags: ["Personal Growth"],
+    note: "Explores why we fall into self-sabotaging patterns and how understanding the emotions behind them can help us change.",
   },
   {
     id: 17,
@@ -152,6 +154,7 @@ const books: Book[] = [
     author: "David Graeber and David Wengrow",
     status: "reading",
     tags: ["History", "Anthropology"],
+    note: "An archaeological and anthropological look at how early societies organized themselves, challenging the idea that farming and cities inevitably led to hierarchy.",
   },
   {
     id: 18,
@@ -159,6 +162,7 @@ const books: Book[] = [
     author: "David Epstein",
     status: "queued",
     tags: ["Learning", "Career"],
+    note: "Explores how trying different pursuits and drawing on a broad set of skills can help people solve unfamiliar problems.",
   },
 ];
 
@@ -195,7 +199,7 @@ export default function BooksPage() {
           {/* Page header */}
           <div className="mb-12">
             <span className="text-[#00ff9f] text-sm font-mono">
-              // bookshelf
+              {"// bookshelf"}
             </span>
             <h1 className="text-3xl md:text-4xl font-bold mt-2 text-[#e0e0e0]">
               <span className="text-[#00d4ff]">$</span> cat ./books.log

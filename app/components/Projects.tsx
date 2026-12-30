@@ -13,11 +13,39 @@ const projects = [
     id: 2,
     title: "Lightning Polar",
     description:
-      "A tool that helps Lightning Network developers quickly spin up local networks for testing. I contribute to the project and serve as a maintainer.",
+      "A tool for spinning up local Lightning networks for testing. As a maintainer, I integrated SimLN so developers can simulate payment activity between nodes.",
     tags: ["TypeScript", "Electron", "Docker"],
     github: "https://github.com/jamaljsr/polar",
+    relatedLink: {
+      label: "simln_integration",
+      url: "https://github.com/jamaljsr/polar/pull/1159",
+    },
     live: null,
     status: "maintainer",
+  },
+  {
+    id: 5,
+    title: "Bitcoin Eyes",
+    description:
+      "An interactive app I built for a BitDevs Kaduna workshop. Participants connect to a local Bitcoin Core node through Polar, run RPC commands, and inspect wallet balances and transactions.",
+    tags: ["TypeScript", "React", "Bitcoin Core"],
+    github: "https://github.com/Abdulkbk/bitcoin-eye",
+    live: null,
+    status: "owner",
+  },
+  {
+    id: 6,
+    title: "Nigerian Real Estate Price Predictor",
+    description:
+      "I scraped Nigerian housing listings, trained a gradient boosting model, and built a Flask app that estimates house prices from location and property features.",
+    tags: ["Python", "Flask", "Machine Learning"],
+    github: "https://github.com/Abdulkbk/house-price-predictor",
+    relatedLink: {
+      label: "data_and_notebooks",
+      url: "https://github.com/Abdulkbk/Nigerian-Real-Estate-Project",
+    },
+    live: null,
+    status: "owner",
   },
   {
     id: 3,
@@ -54,7 +82,7 @@ export default function Projects() {
         {/* Section header */}
         <div className="mb-12">
           <span className="text-[#00ff9f] text-sm font-mono">
-            // 03. projects
+            {"// 03. projects"}
           </span>
           <h2 className="text-2xl md:text-3xl font-bold mt-2 text-[#e0e0e0]">
             <span className="text-[#00d4ff]">$</span> find ./projects -type d
@@ -112,7 +140,7 @@ export default function Projects() {
                 </div>
 
                 {/* Links */}
-                <div className="flex gap-4 pt-4 border-t border-[#2a2a2a]">
+                <div className="flex flex-wrap gap-4 pt-4 border-t border-[#2a2a2a]">
                   <a
                     href={project.github}
                     className="text-xs font-mono text-[#8a8a8a] hover:text-[#00d4ff] transition-colors flex items-center gap-2"
@@ -121,6 +149,16 @@ export default function Projects() {
                     view_source
                     <span className="text-[#00ff9f]">]</span>
                   </a>
+                  {project.relatedLink && (
+                    <a
+                      href={project.relatedLink.url}
+                      className="text-xs font-mono text-[#8a8a8a] hover:text-[#00d4ff] transition-colors flex items-center gap-2"
+                    >
+                      <span className="text-[#00ff9f]">[</span>
+                      {project.relatedLink.label}
+                      <span className="text-[#00ff9f]">]</span>
+                    </a>
+                  )}
                   {project.live && (
                     <a
                       href={project.live}

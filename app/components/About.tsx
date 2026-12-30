@@ -5,7 +5,7 @@ export default function About() {
         {/* Section header */}
         <div className="mb-12">
           <span className="text-[#00ff9f] text-sm font-mono">
-            // 01. about_me
+            {"// 01. about_me"}
           </span>
           <h2 className="text-2xl md:text-3xl font-bold mt-2 text-[#e0e0e0]">
             <span className="text-[#00d4ff]">$</span> cat ./about.txt
@@ -49,9 +49,11 @@ export default function About() {
                 <span className="text-[#555555]">location:</span>
                 <span className="text-[#e0e0e0]">Global</span>
               </div>
-              <div className="flex justify-between border-b border-[#2a2a2a] pb-3">
+              <div className="flex justify-between gap-3 border-b border-[#2a2a2a] pb-3">
                 <span className="text-[#555555]">focus:</span>
-                <span className="text-[#00d4ff]">Software Engineer</span>
+                <span className="text-right text-[#00d4ff]">
+                  Software and Security Engineer
+                </span>
               </div>
               <div className="flex justify-between border-b border-[#2a2a2a] pb-3">
                 <span className="text-[#555555]">domains:</span>

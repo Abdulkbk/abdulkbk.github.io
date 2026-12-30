@@ -14,10 +14,13 @@ const inter = Inter({
   display: "swap",
 });
 
+const title = "Abdullahi Yunus | Software and Security Engineer";
+const description =
+  "Personal portfolio of Abdullahi Yunus - Software and Security Engineer";
+
 export const metadata: Metadata = {
-  title: "Abdulbasit Khalid | Software Engineer",
-  description:
-    "Personal portfolio of Abdulbasit Khalid - Software Engineer specializing in full stack development and distributed systems.",
+  title,
+  description,
   keywords: [
     "software engineer",
     "full stack developer",
@@ -25,12 +28,11 @@ export const metadata: Metadata = {
     "open source",
     "portfolio",
   ],
-  authors: [{ name: "Abdulbasit Khalid" }],
+  authors: [{ name: "Abdullahi Yunus" }],
   openGraph: {
     type: "website",
-    title: "Abdulbasit Khalid | Software Engineer",
-    description:
-      "Personal portfolio of Abdulbasit Khalid - Software Engineer specializing in full stack development and distributed systems.",
+    title,
+    description,
     siteName: "abdulkbk.dev",
   },
 };

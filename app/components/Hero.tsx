@@ -3,14 +3,14 @@
 import { useEffect, useState } from "react";
 
 const roles = [
-  "Software Engineer",
+  "Software and Security Engineer",
   "Security Researcher",
   "Open Source Contributor",
 ];
 
 const data = {
   name: "Abdullahi Yunus",
-  description: "Software engineer exploring the intersections of cryptography, distributed systems, and AI. I craft resilient systems, break down complex problems, and obsess over the elegant math that keeps the internet secure.",
+  description: "I’m a Software and Security Engineer exploring the intersections of cryptography, distributed systems, and AI. I craft resilient systems, break down complex problems, and obsess over the elegant math that keeps the internet secure.",
 }
 
 export default function Hero() {
@@ -31,14 +31,15 @@ export default function Hero() {
         timeout = setTimeout(() => setIsTyping(false), 2000);
       }
     } else {
-      if (displayText.length > 0) {
-        timeout = setTimeout(() => {
-          setDisplayText(displayText.substring(0, displayText.length - 1));
-        }, 40);
-      } else {
-        setCurrentRole((prev) => (prev + 1) % roles.length);
-        setIsTyping(true);
-      }
+      timeout = setTimeout(() => {
+        const remainingText = displayText.slice(0, -1);
+        setDisplayText(remainingText);
+
+        if (remainingText.length === 0) {
+          setCurrentRole((prev) => (prev + 1) % roles.length);
+          setIsTyping(true);
+        }
+      }, 40);
     }
 
     return () => clearTimeout(timeout);
